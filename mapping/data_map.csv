@@ -1,0 +1,13 @@
+source_field,target_table,target_field,target_type,transform,required,personal_data,notes
+CUST_NO,customers,customer_id,TEXT,clean_text,Y,N,Primary key. Links a customer to their accounts
+FULL_NAME,customers,first_name,TEXT,first_name,Y,Y,One source field splits into two target fields
+FULL_NAME,customers,last_name,TEXT,last_name,Y,Y,Everything after the first word
+DOB,customers,date_of_birth,DATE,parse_date,Y,Y,Three legacy formats become ISO YYYY-MM-DD
+EMAIL,customers,email,TEXT,clean_email,N,Y,Lower case. Invalid values become blank and are logged
+PHONE,customers,phone,TEXT,clean_phone,N,Y,Standardised to +353 format
+ACC_REF,accounts,account_id,TEXT,clean_text,Y,N,Primary key. Used to find duplicates
+CUST_NO,accounts,customer_id,TEXT,clean_text,Y,N,Foreign key to customers.customer_id
+PROD_CD,accounts,product,TEXT,map_product,Y,N,PL=Personal Loan CC=Credit Card MTG=Mortgage
+BAL,accounts,balance_cents,INTEGER,parse_cents,Y,N,Stored as whole cents to avoid rounding errors
+OPEN_DT,accounts,opened_on,DATE,parse_date,Y,N,Impossible dates are rejected
+STAT_CD,accounts,status,TEXT,map_status,Y,N,A=Active R=Rescheduled C=Closed. Other codes are rejected
