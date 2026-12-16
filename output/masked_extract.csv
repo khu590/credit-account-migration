@@ -1,0 +1,520 @@
+account_id,customer,birth_year,product,balance,status
+A100001,C***,1979,Personal Loan,22924.33,Active
+A100002,C***,1975,Credit Card,22906.5,Active
+A100003,A***,1992,Personal Loan,4337.0,Active
+A100004,D***,1958,Credit Card,23204.26,Active
+A100005,C***,1975,Credit Card,11709.05,Active
+A100006,M***,1978,Mortgage,7228.07,Rescheduled
+A100007,M***,1978,Credit Card,15965.51,Active
+A100008,A***,1957,Mortgage,23839.25,Rescheduled
+A100009,G***,1967,Credit Card,22656.34,Rescheduled
+A100010,G***,1967,Personal Loan,15233.23,Active
+A100011,A***,1968,Credit Card,2714.54,Active
+A100012,A***,1968,Personal Loan,23253.97,Closed
+A100013,P***,1965,Mortgage,11097.33,Active
+A100014,S***,1972,Mortgage,73.98,Active
+A100015,S***,1972,Credit Card,15274.51,Closed
+A100016,C***,1998,Mortgage,19984.78,Closed
+A100017,C***,1998,Personal Loan,17797.69,Active
+A100018,G***,1994,Credit Card,2735.44,Active
+A100019,A***,1960,Personal Loan,21615.27,Closed
+A100020,N***,1997,Mortgage,4115.57,Rescheduled
+A100021,L***,1963,Personal Loan,10479.4,Active
+A100022,G***,1979,Personal Loan,4156.58,Active
+A100023,G***,1979,Personal Loan,9964.47,Active
+A100024,G***,1969,Credit Card,12014.21,Active
+A100025,P***,1960,Personal Loan,13203.53,Closed
+A100026,P***,1960,Personal Loan,6653.2,Active
+A100027,D***,1976,Personal Loan,24985.94,Closed
+A100028,D***,1976,Mortgage,23757.33,Active
+A100029,S***,1990,Personal Loan,13311.43,Closed
+A100030,C***,1974,Credit Card,10296.03,Closed
+A100031,P***,1955,Credit Card,5682.57,Closed
+A100032,N***,1980,Mortgage,11122.28,Active
+A100033,G***,1958,Mortgage,6827.23,Active
+A100034,C***,1968,Credit Card,6261.5,Active
+A100035,C***,1968,Credit Card,1723.31,Active
+A100036,M***,1991,Credit Card,7476.11,Active
+A100037,G***,1978,Personal Loan,19792.17,Active
+A100038,S***,1957,Credit Card,2961.71,Closed
+A100039,M***,1965,Mortgage,4596.73,Active
+A100042,M***,1981,Mortgage,15952.5,Closed
+A100045,P***,1985,Personal Loan,8402.11,Rescheduled
+A100046,D***,1995,Credit Card,16155.22,Active
+A100047,D***,1995,Credit Card,4520.59,Closed
+A100048,L***,1977,Mortgage,22327.28,Closed
+A100049,L***,1977,Credit Card,21221.93,Rescheduled
+A100050,L***,1977,Credit Card,10084.69,Active
+A100051,L***,1977,Credit Card,9885.37,Active
+A100052,N***,1975,Credit Card,2743.95,Rescheduled
+A100053,G***,1973,Credit Card,24196.2,Active
+A100054,G***,1974,Credit Card,1267.38,Active
+A100055,L***,1957,Mortgage,3571.01,Active
+A100057,A***,1959,Personal Loan,1738.54,Closed
+A100058,A***,1959,Personal Loan,6441.37,Active
+A100059,D***,1996,Personal Loan,4853.85,Active
+A100060,D***,1996,Mortgage,13134.43,Active
+A100061,C***,1976,Mortgage,5127.41,Rescheduled
+A100062,C***,1976,Personal Loan,15592.86,Rescheduled
+A100063,L***,1993,Personal Loan,18315.65,Active
+A100064,D***,1998,Personal Loan,13568.43,Active
+A100065,L***,1988,Personal Loan,20499.32,Active
+A100066,D***,1955,Credit Card,17096.83,Rescheduled
+A100067,D***,1955,Credit Card,20636.53,Active
+A100068,G***,1982,Credit Card,22318.47,Rescheduled
+A100069,G***,1982,Credit Card,11413.05,Active
+A100070,M***,1971,Mortgage,24779.06,Active
+A100071,P***,1987,Credit Card,5359.27,Active
+A100072,P***,1987,Mortgage,5346.54,Closed
+A100073,P***,1997,Personal Loan,20087.41,Active
+A100074,D***,1968,Mortgage,5018.21,Rescheduled
+A100075,L***,1981,Mortgage,2576.24,Active
+A100076,L***,1981,Mortgage,11150.06,Active
+A100077,S***,1969,Credit Card,19759.55,Active
+A100078,S***,1969,Personal Loan,19093.45,Closed
+A100079,S***,1965,Personal Loan,6015.82,Closed
+A100080,D***,1994,Credit Card,16932.43,Rescheduled
+A100081,D***,1994,Mortgage,3423.97,Active
+A100082,D***,1957,Mortgage,920.12,Rescheduled
+A100083,D***,1957,Mortgage,21816.92,Closed
+A100084,G***,1963,Personal Loan,4437.23,Rescheduled
+A100085,P***,1958,Credit Card,4912.1,Closed
+A100086,L***,1959,Personal Loan,18590.54,Active
+A100087,P***,1998,Credit Card,6692.86,Rescheduled
+A100088,C***,1965,Mortgage,12291.56,Rescheduled
+A100089,L***,1995,Mortgage,21367.16,Rescheduled
+A100090,L***,1995,Mortgage,14305.4,Active
+A100091,D***,1998,Mortgage,13993.54,Active
+A100092,S***,1989,Mortgage,19888.06,Active
+A100093,S***,1989,Personal Loan,20825.58,Active
+A100094,C***,1963,Mortgage,17245.74,Active
+A100095,M***,1990,Credit Card,15988.74,Active
+A100096,M***,1990,Personal Loan,2919.77,Active
+A100097,G***,1964,Credit Card,1979.0,Active
+A100098,G***,1976,Personal Loan,7179.63,Active
+A100099,L***,1967,Mortgage,10759.17,Closed
+A100100,N***,1994,Credit Card,10539.87,Rescheduled
+A100101,C***,1989,Personal Loan,12432.87,Active
+A100102,C***,1989,Mortgage,23786.78,Rescheduled
+A100103,P***,1986,Mortgage,5786.93,Rescheduled
+A100104,A***,1987,Personal Loan,17477.46,Active
+A100105,A***,1987,Mortgage,22315.56,Rescheduled
+A100106,P***,1965,Mortgage,16718.64,Active
+A100107,P***,1965,Mortgage,11142.19,Active
+A100108,D***,1988,Credit Card,23597.13,Active
+A100109,L***,1991,Personal Loan,20712.17,Active
+A100110,G***,1988,Mortgage,24684.83,Active
+A100111,L***,1991,Credit Card,18646.83,Active
+A100113,S***,1973,Credit Card,9822.67,Active
+A100114,N***,1977,Credit Card,673.28,Active
+A100115,P***,1966,Credit Card,20025.2,Active
+A100116,L***,1974,Credit Card,12701.29,Rescheduled
+A100117,L***,1974,Credit Card,16895.04,Rescheduled
+A100118,C***,1983,Mortgage,24601.97,Closed
+A100119,S***,1995,Mortgage,4848.87,Rescheduled
+A100120,S***,1995,Credit Card,9633.71,Rescheduled
+A100121,C***,1993,Personal Loan,19942.23,Rescheduled
+A100122,C***,1966,Mortgage,13876.35,Rescheduled
+A100123,C***,1966,Credit Card,2207.8,Active
+A100124,D***,1974,Mortgage,14734.84,Closed
+A100125,S***,1957,Credit Card,7617.19,Active
+A100126,A***,1967,Personal Loan,1335.85,Rescheduled
+A100127,G***,1985,Mortgage,23856.59,Active
+A100128,D***,1962,Credit Card,18590.67,Active
+A100129,M***,1964,Mortgage,22151.21,Rescheduled
+A100130,D***,1955,Credit Card,12190.29,Rescheduled
+A100131,N***,1989,Personal Loan,14904.84,Active
+A100132,N***,1989,Personal Loan,19333.49,Rescheduled
+A100133,G***,1965,Mortgage,19347.86,Active
+A100134,G***,1965,Credit Card,10255.43,Active
+A100135,G***,1985,Mortgage,4832.62,Active
+A100136,G***,1985,Personal Loan,6244.56,Active
+A100137,N***,1968,Mortgage,19509.6,Closed
+A100138,D***,1983,Credit Card,12751.2,Closed
+A100139,C***,1996,Mortgage,3268.33,Rescheduled
+A100140,D***,1958,Mortgage,19999.32,Active
+A100141,M***,2000,Credit Card,18410.91,Active
+A100142,M***,2000,Credit Card,15312.98,Active
+A100143,D***,1985,Credit Card,16263.67,Active
+A100144,D***,1985,Mortgage,24491.86,Rescheduled
+A100145,N***,1962,Mortgage,5410.05,Rescheduled
+A100146,S***,1956,Personal Loan,20445.68,Active
+A100147,P***,2000,Mortgage,14174.92,Active
+A100148,P***,2000,Mortgage,7635.22,Rescheduled
+A100149,A***,1987,Mortgage,12000.74,Active
+A100150,A***,1987,Credit Card,13030.02,Closed
+A100151,L***,1980,Mortgage,8425.92,Rescheduled
+A100152,M***,1964,Credit Card,11491.69,Active
+A100153,S***,1986,Personal Loan,15735.08,Active
+A100154,S***,1986,Credit Card,1232.27,Active
+A100155,A***,1997,Personal Loan,270.25,Active
+A100156,A***,1997,Mortgage,23068.51,Active
+A100157,P***,1982,Personal Loan,19222.73,Closed
+A100158,P***,1982,Mortgage,739.34,Active
+A100159,P***,1955,Mortgage,7906.51,Active
+A100160,C***,2000,Mortgage,1875.96,Active
+A100161,M***,1985,Mortgage,24456.79,Active
+A100162,S***,1970,Personal Loan,7695.29,Active
+A100163,S***,1970,Personal Loan,8505.33,Active
+A100164,S***,1997,Personal Loan,15022.58,Active
+A100165,M***,1990,Credit Card,20917.64,Rescheduled
+A100166,C***,1971,Mortgage,13803.95,Closed
+A100167,G***,1994,Credit Card,18292.72,Rescheduled
+A100168,M***,1969,Personal Loan,1509.57,Active
+A100169,M***,1957,Credit Card,15653.37,Active
+A100170,G***,1980,Mortgage,20981.42,Active
+A100171,L***,1980,Personal Loan,19010.04,Active
+A100172,M***,1981,Credit Card,7351.9,Active
+A100173,M***,1981,Personal Loan,5874.91,Closed
+A100174,D***,1996,Credit Card,13022.59,Rescheduled
+A100175,G***,1961,Mortgage,19588.46,Closed
+A100176,D***,1966,Credit Card,6467.93,Active
+A100177,D***,1966,Mortgage,14563.25,Active
+A100178,S***,1966,Mortgage,21129.44,Closed
+A100179,D***,1958,Mortgage,11150.47,Active
+A100180,D***,1958,Mortgage,20939.23,Active
+A100181,L***,1991,Credit Card,6680.37,Active
+A100182,M***,1967,Personal Loan,16773.38,Active
+A100183,M***,1996,Personal Loan,4110.57,Rescheduled
+A100184,S***,1984,Mortgage,20948.77,Rescheduled
+A100185,A***,1990,Personal Loan,14851.49,Closed
+A100186,A***,1990,Credit Card,19787.84,Rescheduled
+A100187,N***,1987,Mortgage,23969.34,Active
+A100188,C***,2000,Personal Loan,5033.29,Active
+A100189,C***,2000,Credit Card,23447.16,Closed
+A100190,G***,1958,Mortgage,19920.26,Closed
+A100191,N***,1983,Credit Card,24952.61,Rescheduled
+A100192,D***,1997,Mortgage,17520.96,Rescheduled
+A100193,P***,1975,Personal Loan,15996.33,Closed
+A100194,P***,1975,Personal Loan,4659.35,Rescheduled
+A100195,N***,1973,Mortgage,2662.26,Closed
+A100196,N***,1973,Mortgage,13683.56,Active
+A100197,N***,1985,Mortgage,11138.15,Active
+A100198,N***,1985,Credit Card,23457.85,Active
+A100199,L***,1998,Mortgage,5161.77,Rescheduled
+A100200,M***,1981,Mortgage,18604.59,Active
+A100201,S***,1979,Personal Loan,10086.21,Active
+A100202,S***,1979,Personal Loan,2251.63,Rescheduled
+A100203,C***,1955,Mortgage,20075.64,Active
+A100204,A***,1975,Personal Loan,17577.36,Active
+A100205,P***,1955,Credit Card,11985.38,Rescheduled
+A100206,N***,1996,Mortgage,19298.26,Active
+A100207,P***,1972,Credit Card,21662.43,Active
+A100208,N***,1997,Credit Card,9928.47,Closed
+A100209,D***,1978,Credit Card,5008.7,Closed
+A100210,P***,1981,Personal Loan,20106.4,Closed
+A100211,L***,1974,Mortgage,18787.96,Closed
+A100212,L***,1974,Personal Loan,4756.37,Closed
+A100213,S***,1969,Mortgage,8665.16,Closed
+A100214,S***,1969,Personal Loan,18734.89,Rescheduled
+A100215,L***,1960,Credit Card,963.11,Active
+A100216,L***,1960,Personal Loan,24306.13,Active
+A100217,S***,1961,Mortgage,5730.29,Rescheduled
+A100218,L***,1988,Personal Loan,14636.52,Closed
+A100219,N***,1955,Credit Card,22885.69,Active
+A100220,N***,1955,Credit Card,19370.02,Active
+A100221,A***,1956,Credit Card,1458.29,Active
+A100222,A***,1956,Credit Card,16922.23,Active
+A100223,N***,1980,Personal Loan,13499.66,Closed
+A100224,N***,1980,Credit Card,9321.2,Closed
+A100225,D***,1993,Mortgage,16036.78,Active
+A100226,D***,1993,Credit Card,12628.23,Active
+A100227,S***,1967,Mortgage,23424.3,Active
+A100228,S***,1962,Personal Loan,8039.37,Closed
+A100229,S***,1962,Personal Loan,1708.74,Active
+A100230,M***,1956,Personal Loan,20137.39,Active
+A100231,M***,1956,Credit Card,23205.88,Closed
+A100232,M***,1978,Credit Card,19741.85,Rescheduled
+A100233,A***,1974,Mortgage,24341.01,Active
+A100234,A***,1974,Personal Loan,13885.55,Closed
+A100235,M***,1998,Personal Loan,14821.33,Active
+A100236,S***,1958,Mortgage,5816.81,Active
+A100237,A***,2000,Mortgage,20317.05,Closed
+A100238,A***,2000,Credit Card,23187.6,Active
+A100239,S***,1956,Personal Loan,4538.59,Active
+A100240,D***,1977,Credit Card,17080.02,Active
+A100241,P***,1957,Personal Loan,20015.1,Active
+A100242,P***,1957,Credit Card,3518.1,Active
+A100243,S***,1975,Personal Loan,2002.95,Closed
+A100244,A***,1983,Personal Loan,16755.74,Active
+A100245,A***,1983,Credit Card,23818.94,Rescheduled
+A100246,N***,1999,Credit Card,3238.43,Active
+A100247,P***,1999,Mortgage,7840.4,Closed
+A100248,P***,1961,Mortgage,6520.84,Active
+A100249,P***,1961,Personal Loan,3888.64,Active
+A100250,C***,1962,Credit Card,21543.32,Active
+A100251,C***,1962,Personal Loan,23295.66,Active
+A100253,P***,1989,Credit Card,11329.27,Active
+A100254,N***,1979,Personal Loan,10607.05,Closed
+A100255,S***,1964,Credit Card,15983.73,Closed
+A100256,N***,1983,Credit Card,7500.64,Rescheduled
+A100257,D***,1984,Personal Loan,23699.6,Closed
+A100258,A***,1973,Personal Loan,20992.29,Active
+A100259,N***,1988,Mortgage,16860.98,Active
+A100260,N***,1988,Mortgage,15129.75,Active
+A100261,M***,1958,Credit Card,13958.17,Active
+A100262,S***,2001,Credit Card,18747.3,Closed
+A100263,S***,1985,Personal Loan,3651.01,Active
+A100264,M***,1973,Mortgage,18428.01,Active
+A100265,P***,1965,Mortgage,6943.51,Closed
+A100266,P***,1965,Credit Card,6766.57,Active
+A100267,G***,1971,Credit Card,8326.38,Active
+A100268,S***,1979,Credit Card,15392.47,Active
+A100269,L***,1983,Credit Card,4841.24,Active
+A100270,L***,1983,Mortgage,12525.74,Active
+A100271,M***,1976,Mortgage,5979.0,Active
+A100272,M***,1976,Credit Card,24159.11,Closed
+A100273,N***,1969,Mortgage,18966.35,Rescheduled
+A100274,N***,1989,Credit Card,20674.47,Active
+A100275,C***,1957,Credit Card,22598.93,Rescheduled
+A100276,S***,1965,Personal Loan,22784.94,Active
+A100277,G***,1977,Credit Card,3698.33,Closed
+A100278,M***,1993,Mortgage,2539.64,Closed
+A100279,S***,1984,Personal Loan,4044.03,Active
+A100280,S***,1984,Personal Loan,5615.45,Rescheduled
+A100281,L***,1979,Credit Card,3954.67,Active
+A100282,L***,1984,Mortgage,19278.75,Closed
+A100283,L***,1984,Personal Loan,16731.41,Active
+A100284,M***,1985,Mortgage,14467.48,Rescheduled
+A100285,A***,1969,Mortgage,5582.83,Active
+A100286,M***,1962,Mortgage,16673.77,Active
+A100287,C***,1974,Mortgage,21837.07,Active
+A100288,C***,1966,Personal Loan,4346.1,Active
+A100289,G***,1967,Credit Card,6933.54,Active
+A100290,G***,1967,Mortgage,17318.36,Active
+A100291,C***,1966,Personal Loan,13241.23,Active
+A100292,S***,1980,Personal Loan,21420.92,Active
+A100293,S***,1980,Credit Card,10088.69,Rescheduled
+A100294,D***,1956,Credit Card,17702.29,Active
+A100295,D***,1956,Mortgage,750.0,Active
+A100296,A***,1990,Credit Card,17474.48,Closed
+A100297,A***,1990,Mortgage,22600.9,Active
+A100298,C***,1973,Credit Card,2823.06,Active
+A100299,C***,1973,Personal Loan,2478.75,Rescheduled
+A100300,D***,1959,Personal Loan,7417.12,Active
+A100301,D***,1959,Credit Card,6921.63,Active
+A100303,C***,1995,Credit Card,7049.51,Closed
+A100304,C***,1995,Personal Loan,4887.44,Active
+A100305,A***,1959,Mortgage,1533.25,Active
+A100306,S***,1983,Mortgage,21107.12,Closed
+A100307,A***,1961,Credit Card,23248.33,Active
+A100308,D***,1976,Personal Loan,22974.35,Active
+A100309,S***,1986,Mortgage,15832.11,Active
+A100310,S***,1992,Personal Loan,3951.82,Active
+A100311,L***,1963,Mortgage,24875.9,Active
+A100312,S***,1978,Credit Card,13390.3,Active
+A100313,N***,1964,Credit Card,13221.51,Active
+A100314,L***,1996,Mortgage,12809.7,Active
+A100315,L***,1996,Personal Loan,6271.15,Rescheduled
+A100316,S***,1981,Mortgage,23368.39,Rescheduled
+A100317,C***,1965,Credit Card,16851.61,Closed
+A100318,P***,1956,Credit Card,3907.86,Active
+A100319,N***,1993,Personal Loan,17945.58,Active
+A100320,N***,1993,Credit Card,11787.95,Closed
+A100322,S***,1956,Credit Card,20378.93,Rescheduled
+A100323,S***,1956,Personal Loan,11392.89,Active
+A100324,A***,1960,Personal Loan,6745.14,Closed
+A100325,A***,1989,Mortgage,13388.06,Active
+A100326,A***,1989,Mortgage,14800.61,Active
+A100327,L***,1982,Mortgage,9806.93,Rescheduled
+A100328,A***,1973,Personal Loan,2547.95,Closed
+A100329,M***,1988,Credit Card,12706.94,Rescheduled
+A100330,L***,1970,Personal Loan,24752.35,Active
+A100331,N***,1955,Mortgage,13396.98,Active
+A100332,M***,1976,Credit Card,14132.35,Active
+A100333,C***,1978,Mortgage,18430.28,Rescheduled
+A100334,G***,1988,Personal Loan,9511.62,Active
+A100335,G***,1988,Credit Card,892.13,Active
+A100336,N***,1969,Mortgage,20297.44,Active
+A100337,N***,1969,Personal Loan,18261.68,Active
+A100338,S***,1978,Credit Card,2131.86,Active
+A100339,M***,1993,Personal Loan,20196.43,Active
+A100340,M***,1993,Personal Loan,12289.45,Rescheduled
+A100341,L***,1978,Credit Card,15611.72,Active
+A100342,P***,1996,Mortgage,6388.87,Active
+A100343,S***,1975,Mortgage,22511.1,Active
+A100344,C***,1958,Personal Loan,6234.4,Active
+A100345,C***,1958,Personal Loan,8133.51,Rescheduled
+A100346,S***,1978,Credit Card,23385.6,Closed
+A100347,L***,1992,Mortgage,24709.74,Active
+A100348,L***,1992,Mortgage,12049.6,Rescheduled
+A100349,L***,1997,Personal Loan,16899.35,Active
+A100350,A***,1979,Credit Card,11808.59,Active
+A100351,P***,1983,Personal Loan,3794.96,Rescheduled
+A100352,P***,1983,Credit Card,21713.63,Active
+A100353,P***,1991,Personal Loan,8135.08,Rescheduled
+A100354,A***,1972,Mortgage,5245.6,Rescheduled
+A100355,D***,1970,Credit Card,6908.25,Active
+A100356,G***,1969,Credit Card,8720.92,Active
+A100357,A***,1966,Mortgage,10636.02,Rescheduled
+A100358,M***,1977,Mortgage,16707.78,Active
+A100359,M***,1977,Mortgage,23599.21,Active
+A100360,L***,1985,Personal Loan,12582.2,Active
+A100361,D***,1983,Credit Card,20911.32,Rescheduled
+A100362,D***,1983,Mortgage,1531.38,Active
+A100363,S***,1987,Credit Card,7647.38,Active
+A100364,S***,1987,Personal Loan,23497.48,Active
+A100365,S***,1975,Credit Card,24610.61,Active
+A100366,D***,1961,Mortgage,16058.36,Active
+A100367,D***,1961,Personal Loan,5811.51,Rescheduled
+A100368,N***,1971,Mortgage,13195.53,Active
+A100369,S***,1969,Credit Card,18060.74,Active
+A100370,A***,1972,Mortgage,801.45,Active
+A100371,P***,1964,Personal Loan,2788.33,Closed
+A100372,D***,1985,Personal Loan,15118.07,Active
+A100373,S***,1973,Mortgage,15425.95,Active
+A100374,S***,1959,Personal Loan,878.02,Rescheduled
+A100375,S***,1959,Personal Loan,15998.99,Active
+A100376,S***,1982,Mortgage,11373.66,Active
+A100377,S***,1982,Mortgage,21507.42,Active
+A100378,C***,1972,Mortgage,15062.32,Active
+A100379,S***,1973,Personal Loan,3783.04,Active
+A100380,S***,1964,Credit Card,11128.2,Active
+A100381,P***,1983,Personal Loan,455.68,Active
+A100382,L***,1979,Credit Card,16859.82,Rescheduled
+A100383,G***,1965,Credit Card,4400.04,Rescheduled
+A100384,N***,1989,Credit Card,5530.08,Rescheduled
+A100385,N***,1989,Personal Loan,1978.21,Closed
+A100386,D***,1975,Credit Card,4044.74,Active
+A100387,D***,1975,Personal Loan,16192.89,Active
+A100388,S***,1999,Credit Card,13928.73,Closed
+A100389,G***,1976,Credit Card,3741.82,Rescheduled
+A100391,S***,1985,Mortgage,23544.42,Active
+A100392,L***,1963,Mortgage,12296.67,Active
+A100393,A***,1999,Credit Card,4536.29,Active
+A100394,G***,1996,Mortgage,2000.36,Rescheduled
+A100395,D***,1967,Credit Card,23253.99,Active
+A100396,D***,1966,Mortgage,13549.1,Active
+A100397,D***,1966,Credit Card,11525.44,Active
+A100398,N***,2000,Mortgage,23268.89,Closed
+A100399,N***,2000,Mortgage,12237.78,Active
+A100400,S***,1983,Mortgage,23984.3,Closed
+A100401,S***,1983,Credit Card,12042.68,Active
+A100402,G***,1959,Mortgage,12071.52,Active
+A100403,S***,1957,Personal Loan,23617.16,Closed
+A100405,G***,1959,Personal Loan,18633.44,Closed
+A100407,C***,1970,Mortgage,11756.81,Closed
+A100408,P***,1984,Mortgage,13582.08,Closed
+A100409,S***,1961,Mortgage,2909.52,Closed
+A100410,S***,1961,Personal Loan,16970.53,Active
+A100411,M***,1981,Personal Loan,419.25,Active
+A100412,M***,1981,Personal Loan,10276.85,Active
+A100413,G***,1980,Credit Card,18738.01,Active
+A100414,G***,1980,Mortgage,13484.89,Closed
+A100416,S***,1960,Mortgage,3074.95,Rescheduled
+A100417,M***,1962,Mortgage,3004.55,Rescheduled
+A100418,M***,1962,Mortgage,18971.58,Active
+A100419,G***,1955,Personal Loan,24612.18,Closed
+A100420,G***,1955,Credit Card,4501.64,Active
+A100421,P***,1989,Personal Loan,22425.25,Active
+A100422,N***,1988,Personal Loan,1802.09,Closed
+A100423,C***,1973,Personal Loan,6025.0,Active
+A100424,C***,1973,Personal Loan,8200.63,Rescheduled
+A100425,S***,1981,Credit Card,24401.94,Active
+A100426,C***,1961,Mortgage,12870.95,Closed
+A100427,M***,1993,Credit Card,18342.36,Active
+A100428,L***,1994,Mortgage,7422.33,Active
+A100429,S***,1978,Mortgage,21322.6,Active
+A100430,A***,1978,Credit Card,15393.54,Rescheduled
+A100431,S***,1963,Mortgage,10069.38,Active
+A100432,S***,1963,Personal Loan,18765.84,Rescheduled
+A100433,M***,1974,Personal Loan,9865.45,Active
+A100434,G***,1995,Mortgage,21917.96,Closed
+A100435,D***,1988,Mortgage,3314.74,Closed
+A100436,D***,1988,Credit Card,17072.25,Closed
+A100437,A***,1967,Personal Loan,11828.0,Active
+A100438,A***,1967,Mortgage,5013.12,Active
+A100439,L***,1997,Personal Loan,991.45,Closed
+A100440,N***,2000,Personal Loan,10882.19,Closed
+A100441,A***,1962,Personal Loan,7204.08,Active
+A100442,D***,1978,Personal Loan,24821.39,Active
+A100443,C***,1973,Personal Loan,4089.05,Closed
+A100444,C***,1998,Mortgage,18148.28,Closed
+A100445,G***,1998,Personal Loan,24214.25,Rescheduled
+A100446,G***,1998,Personal Loan,9802.29,Active
+A100447,S***,1955,Mortgage,15779.89,Active
+A100448,C***,1993,Mortgage,17815.45,Rescheduled
+A100449,C***,1993,Credit Card,8593.53,Active
+A100450,S***,1998,Mortgage,16748.77,Active
+A100451,S***,1998,Mortgage,18781.54,Closed
+A100452,G***,1959,Credit Card,6145.51,Active
+A100453,P***,1988,Mortgage,16854.26,Closed
+A100454,A***,1999,Personal Loan,12045.98,Active
+A100455,A***,1999,Mortgage,7158.62,Active
+A100456,N***,1979,Personal Loan,24631.98,Active
+A100457,C***,1980,Mortgage,9541.52,Closed
+A100458,A***,1970,Credit Card,21154.44,Active
+A100459,S***,1977,Credit Card,14296.4,Active
+A100460,L***,1978,Credit Card,9693.96,Closed
+A100461,L***,1978,Mortgage,457.82,Active
+A100462,G***,1961,Mortgage,9217.32,Active
+A100464,C***,1955,Credit Card,13279.54,Active
+A100465,C***,1955,Credit Card,21488.49,Active
+A100466,A***,1992,Mortgage,16563.68,Closed
+A100467,L***,1955,Credit Card,4275.67,Closed
+A100469,M***,1999,Credit Card,15362.48,Closed
+A100470,N***,1975,Credit Card,18178.56,Active
+A100471,N***,1975,Personal Loan,19888.51,Active
+A100472,S***,1983,Credit Card,2051.07,Active
+A100473,S***,1983,Credit Card,10715.68,Active
+A100474,P***,1987,Personal Loan,17320.5,Closed
+A100475,S***,1980,Personal Loan,18795.6,Active
+A100476,N***,1992,Personal Loan,3368.19,Active
+A100477,P***,1990,Credit Card,21899.62,Active
+A100478,P***,1990,Mortgage,5294.55,Active
+A100479,S***,1990,Personal Loan,2307.6,Active
+A100480,S***,1990,Mortgage,11058.04,Rescheduled
+A100481,P***,1977,Personal Loan,22143.17,Active
+A100482,M***,1996,Personal Loan,22669.36,Closed
+A100483,G***,1982,Credit Card,18582.96,Active
+A100484,P***,1955,Personal Loan,22493.67,Active
+A100485,A***,1981,Credit Card,7959.24,Active
+A100486,N***,1988,Mortgage,10097.95,Closed
+A100487,N***,1988,Credit Card,11325.21,Active
+A100488,P***,1995,Personal Loan,20685.8,Active
+A100489,P***,1995,Personal Loan,22488.29,Active
+A100490,N***,1955,Credit Card,9159.52,Active
+A100491,L***,1984,Mortgage,3044.09,Active
+A100492,G***,1965,Personal Loan,1455.52,Active
+A100493,G***,1965,Credit Card,19881.74,Active
+A100494,A***,1965,Personal Loan,15167.38,Active
+A100495,G***,1956,Personal Loan,10245.9,Closed
+A100496,N***,1963,Mortgage,14244.45,Active
+A100497,N***,1963,Personal Loan,22546.28,Active
+A100498,S***,1994,Credit Card,5701.07,Rescheduled
+A100499,S***,1998,Mortgage,13626.15,Closed
+A100500,N***,1968,Personal Loan,19095.45,Active
+A100501,A***,1987,Credit Card,22655.47,Rescheduled
+A100502,S***,1980,Mortgage,4087.28,Active
+A100503,N***,1973,Mortgage,23999.98,Closed
+A100504,D***,1959,Personal Loan,598.87,Rescheduled
+A100505,A***,1992,Personal Loan,22238.74,Active
+A100506,S***,1963,Personal Loan,7996.54,Active
+A100507,S***,1992,Mortgage,19290.13,Active
+A100508,S***,1992,Mortgage,7616.37,Active
+A100509,S***,1994,Mortgage,17344.93,Active
+A100510,D***,1974,Credit Card,19025.17,Active
+A100511,P***,1956,Personal Loan,9356.6,Active
+A100512,S***,1968,Credit Card,5855.26,Active
+A100513,P***,1990,Credit Card,13668.57,Closed
+A100514,P***,1990,Mortgage,4049.85,Closed
+A100515,G***,1960,Mortgage,9559.22,Rescheduled
+A100516,A***,1958,Mortgage,21122.25,Rescheduled
+A100517,L***,2000,Personal Loan,6258.09,Closed
+A100518,A***,1990,Personal Loan,5518.33,Rescheduled
+A100519,D***,1977,Personal Loan,24209.95,Active
+A100520,M***,1983,Credit Card,7149.08,Active
+A100521,L***,1975,Personal Loan,3649.31,Closed
+A100522,L***,1975,Credit Card,6244.02,Active
+A100523,P***,1997,Personal Loan,8936.69,Closed
+A100524,P***,1997,Mortgage,20309.59,Active
+A100525,G***,1958,Personal Loan,11428.36,Rescheduled
+A100526,P***,1964,Mortgage,16017.76,Rescheduled
+A100527,D***,1962,Personal Loan,951.29,Active
+A100528,D***,1962,Credit Card,20599.27,Active
+A100529,M***,1982,Credit Card,10857.85,Active
+A100531,S***,1975,Mortgage,13152.28,Active
+A100533,S***,1973,Mortgage,23426.54,Active
+A100535,N***,1983,Mortgage,1148.83,Closed
+A100536,D***,1975,Personal Loan,20040.14,Active
+A100537,N***,1999,Credit Card,1401.8,Active

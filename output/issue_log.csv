@@ -1,0 +1,44 @@
+source_row,account_ref,field,issue,action
+15,A100043,BAL,missing or invalid,rejected
+16,A100252,OPEN_DT,missing or invalid,rejected
+17,A100463,STAT_CD,missing or invalid,rejected
+29,A100532,OPEN_DT,missing or invalid,rejected
+55,A100408,ACC_REF,exact duplicate,removed
+77,A100530,ACC_REF,conflicting duplicate,rejected
+86,A100040,BAL,missing or invalid,rejected
+92,A100502,EMAIL,missing or invalid,set to blank
+99,A100469,EMAIL,missing or invalid,set to blank
+127,A100468,STAT_CD,missing or invalid,rejected
+143,A100451,ACC_REF,exact duplicate,removed
+174,A100450,EMAIL,missing or invalid,set to blank
+194,A100208,EMAIL,missing or invalid,set to blank
+199,A100044,STAT_CD,missing or invalid,rejected
+207,A100415,BAL,missing or invalid,rejected
+209,A100056,ACC_REF,conflicting duplicate,rejected
+216,A100406,OPEN_DT,missing or invalid,rejected
+266,A100397,ACC_REF,exact duplicate,removed
+272,A100051,ACC_REF,exact duplicate,removed
+282,A100299,ACC_REF,exact duplicate,removed
+304,A100529,ACC_REF,exact duplicate,removed
+310,A100333,EMAIL,missing or invalid,set to blank
+330,A100433,ACC_REF,exact duplicate,removed
+367,A100321,BAL,missing or invalid,rejected
+381,A100302,ACC_REF,conflicting duplicate,rejected
+387,A100182,EMAIL,missing or invalid,set to blank
+427,A100473,ACC_REF,exact duplicate,removed
+428,A100195,ACC_REF,exact duplicate,removed
+435,A100530,ACC_REF,conflicting duplicate,rejected
+441,A100404,BAL,missing or invalid,rejected
+453,A100056,ACC_REF,conflicting duplicate,rejected
+471,A100293,ACC_REF,exact duplicate,removed
+485,A100041,OPEN_DT,missing or invalid,rejected
+487,A100210,EMAIL,missing or invalid,set to blank
+491,A100302,ACC_REF,conflicting duplicate,rejected
+492,A100112,STAT_CD,missing or invalid,rejected
+494,A100253,EMAIL,missing or invalid,set to blank
+501,A100438,EMAIL,missing or invalid,set to blank
+511,A100068,EMAIL,missing or invalid,set to blank
+512,A100534,STAT_CD,missing or invalid,rejected
+521,A100312,ACC_REF,exact duplicate,removed
+528,A100390,BAL,missing or invalid,rejected
+540,A100171,ACC_REF,exact duplicate,removed
